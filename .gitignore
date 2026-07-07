@@ -1,0 +1,40 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+DATASET/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ML model checkpoints & weights
+checkpoints/
+*.ckpt
+*.ckpt.*
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.safetensors
+
+# Large dataset files (uncomment if needed)
+ *.csv
+ *.parquet
+ *.feather
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Virtual environments
+.venv/
+venv/
+env/
